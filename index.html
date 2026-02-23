@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gorisal UA — Планувальник дня</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>Планувальник дня</h1>
+      <p class="subtitle">Додай справи та відмічай виконані ✅</p>
+
+      <form id="task-form" class="task-form">
+        <input id="task-input" type="text" placeholder="Наприклад: Зробити демо веб-застосунку" required maxlength="120" />
+        <button type="submit">Додати</button>
+      </form>
+
+      <section>
+        <ul id="task-list" class="task-list" aria-live="polite"></ul>
+      </section>
+
+      <div class="actions">
+        <button id="clear-completed" type="button">Прибрати виконані</button>
+      </div>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
